@@ -25,7 +25,6 @@ players = []
 for i in range(n):
     players.append(deck[i * cards:(i + 1) * cards])
 
-# Score of each player
 score = [0] * n
 
 for r in range(cards):
